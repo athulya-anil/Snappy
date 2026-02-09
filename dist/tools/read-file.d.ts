@@ -1,0 +1,3 @@
+import type { Tool } from "./types.js";
+export declare const readFileTool: Tool;
+//# sourceMappingURL=read-file.d.ts.map
